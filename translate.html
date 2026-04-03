@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>En ↔ Sindhi</title>
+<style>
+textarea { border-radius: 17px; height: 120px; width: 48%; font-size: 16px; }
+.credit { color: blue; fontsize: 30px; margin-top: 10px; }
+</style>
+<style>
+body{
+    background-color: rgb(189 241 143 / 90%);
+}
+</style>
+...
+</form>
+<style>
+span{
+     font-weight: bold;
+     font-style: italic;
+     font-size: 18px;
+
+}
+</style>
+<div class="credit"><span>Made by Azlan Zia Mahesar </span></div>
+</head>
+<body>
+<form action="/translate" method="post" class="translator">
+  <textarea name="english" placeholder="English">{{ english }}</textarea>
+  <textarea name="sindhi" placeholder="Sindhi">{{ sindhi }}</textarea>
+  <button type="submit">Translate</button>
+</form>
+</body>
+</html>
